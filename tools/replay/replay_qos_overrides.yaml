@@ -1,0 +1,11 @@
+# Deep reliable QoS overrides for `ros2 bag play` to prevent IMU/LiDAR drops during replay.
+/imu/data:
+  history: keep_last
+  depth: 8000
+  reliability: reliable
+  durability: volatile
+/velodyne_points:
+  history: keep_last
+  depth: 200
+  reliability: reliable
+  durability: volatile

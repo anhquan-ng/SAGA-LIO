@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use SAGA-LIO, please cite Duc-Anh-Quan Nguyen et al. (2026) below."
+title: "SAGA-LIO: Scan-context And Gravity-Anchored LiDAR-Inertial Odometry"
+url: "https://anhquan-ng.github.io/saga-lio-page/"
+repository-code: "https://github.com/anhquan-ng/SAGA-LIO"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Duc-Anh-Quan"
+    affiliation: "Ho Chi Minh City University of Technology (HCMUT), VNU-HCM"
+  - family-names: "Ho"
+    given-names: "Van-Phong"
+    affiliation: "Ho Chi Minh City University of Technology (HCMUT), VNU-HCM"
+  - family-names: "Nguyen"
+    given-names: "Anh-Huy"
+    affiliation: "Ho Chi Minh City University of Technology (HCMUT), VNU-HCM"
+  - family-names: "Nguyen"
+    given-names: "Vinh-Hao"
+    affiliation: "Ho Chi Minh City University of Technology (HCMUT), VNU-HCM"
+license: GPL-2.0-only
+preferred-citation:
+  type: software
+  title: "SAGA-LIO: Scan-Context and Gravity-Anchored LiDAR-Inertial Odometry for Long-Horizon Drift Reduction"
+  authors:
+    - family-names: "Nguyen"
+      given-names: "Duc-Anh-Quan"
+      affiliation: "Ho Chi Minh City University of Technology (HCMUT), VNU-HCM"
+    - family-names: "Ho"
+      given-names: "Van-Phong"
+      affiliation: "Ho Chi Minh City University of Technology (HCMUT), VNU-HCM"
+    - family-names: "Nguyen"
+      given-names: "Anh-Huy"
+      affiliation: "Ho Chi Minh City University of Technology (HCMUT), VNU-HCM"
+    - family-names: "Nguyen"
+      given-names: "Vinh-Hao"
+      affiliation: "Ho Chi Minh City University of Technology (HCMUT), VNU-HCM"
+  year: 2026
+  url: "https://anhquan-ng.github.io/saga-lio-page/"

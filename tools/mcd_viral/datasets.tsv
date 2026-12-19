@@ -1,0 +1,17 @@
+# dataset	prepared_bag	lidar_src	imu_src	imu_topic	groundtruth_csv	repeats
+ntu_day_02	/data/mcd_viral/prepared_bags/ntu_day_02	/data/mcd_viral/raw/ntu_day_02_mid70	/data/mcd_viral/raw/ntu_day_02_vn100	/vn100/imu	/data/mcd_viral/groundtruth/ntu_day_02.csv	1
+ntu_day_01	/data/mcd_viral/prepared_bags/ntu_day_01	/data/mcd_viral/raw/ntu_day_01_mid70	/data/mcd_viral/raw/ntu_day_01_vn100	/vn100/imu	/data/mcd_viral/groundtruth/ntu_day_01.csv	1
+ntu_day_10	/data/mcd_viral/prepared_bags/ntu_day_10	/data/mcd_viral/raw/ntu_day_10_mid70	/data/mcd_viral/raw/ntu_day_10_vn100	/vn100/imu	/data/mcd_viral/groundtruth/ntu_day_10.csv	1
+ntu_night_08	/data/mcd_viral/prepared_bags/ntu_night_08	/data/mcd_viral/raw/ntu_night_08_mid70	/data/mcd_viral/raw/ntu_night_08_vn100	/vn100/imu	/data/mcd_viral/groundtruth/ntu_night_08.csv	1
+ntu_night_13	/data/mcd_viral/prepared_bags/ntu_night_13	/data/mcd_viral/raw/ntu_night_13_mid70	/data/mcd_viral/raw/ntu_night_13_vn100	/vn100/imu	/data/mcd_viral/groundtruth/ntu_night_13.csv	1
+kth_day_06	/data/mcd_viral/prepared_bags/kth_day_06	/data/mcd_viral/raw/kth_day_06_mid70	/data/mcd_viral/raw/kth_day_06_vn200	/vn200/imu	/data/mcd_viral/groundtruth/kth_day_06.csv	1
+kth_day_09	/data/mcd_viral/prepared_bags/kth_day_09	/data/mcd_viral/raw/kth_day_09_mid70	/data/mcd_viral/raw/kth_day_09_vn200	/vn200/imu	/data/mcd_viral/groundtruth/kth_day_09.csv	1
+kth_day_10	/data/mcd_viral/prepared_bags/kth_day_10	/data/mcd_viral/raw/kth_day_10_mid70	/data/mcd_viral/raw/kth_day_10_vn200	/vn200/imu	/data/mcd_viral/groundtruth/kth_day_10.csv	1
+kth_night_01	/data/mcd_viral/prepared_bags/kth_night_01	/data/mcd_viral/raw/kth_night_01_mid70	/data/mcd_viral/raw/kth_night_01_vn200	/vn200/imu	/data/mcd_viral/groundtruth/kth_night_01.csv	1
+kth_night_04	/data/mcd_viral/prepared_bags/kth_night_04	/data/mcd_viral/raw/kth_night_04_mid70	/data/mcd_viral/raw/kth_night_04_vn200	/vn200/imu	/data/mcd_viral/groundtruth/kth_night_04.csv	1
+kth_night_05	/data/mcd_viral/prepared_bags/kth_night_05	/data/mcd_viral/raw/kth_night_05_mid70	/data/mcd_viral/raw/kth_night_05_vn200	/vn200/imu	/data/mcd_viral/groundtruth/kth_night_05.csv	1
+tuhh_day_02	/data/mcd_viral/prepared_bags/tuhh_day_02	/data/mcd_viral/raw/tuhh_day_02_mid70	/data/mcd_viral/raw/tuhh_day_02_vn200	/vn200/imu	/data/mcd_viral/groundtruth/tuhh_day_02.csv	2
+tuhh_day_03	/data/mcd_viral/prepared_bags/tuhh_day_03	/data/mcd_viral/raw/tuhh_day_03_mid70	/data/mcd_viral/raw/tuhh_day_03_vn200	/vn200/imu	/data/mcd_viral/groundtruth/tuhh_day_03.csv	2
+tuhh_day_04	/data/mcd_viral/prepared_bags/tuhh_day_04	/data/mcd_viral/raw/tuhh_day_04_mid70	/data/mcd_viral/raw/tuhh_day_04_vn200	/vn200/imu	/data/mcd_viral/groundtruth/tuhh_day_04.csv	2
+tuhh_night_08	/data/mcd_viral/prepared_bags/tuhh_night_08	/data/mcd_viral/raw/tuhh_night_08_mid70	/data/mcd_viral/raw/tuhh_night_08_vn200	/vn200/imu	/data/mcd_viral/groundtruth/tuhh_night_08.csv	2
+tuhh_night_09	/data/mcd_viral/prepared_bags/tuhh_night_09	/data/mcd_viral/raw/tuhh_night_09_mid70	/data/mcd_viral/raw/tuhh_night_09_vn200	/vn200/imu	/data/mcd_viral/groundtruth/tuhh_night_09.csv	2

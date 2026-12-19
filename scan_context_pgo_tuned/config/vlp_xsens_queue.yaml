@@ -1,0 +1,47 @@
+/**:
+  ros__parameters:
+    # SAGA-LIO back-end parameters.
+    # Body-frame points match the frame of FAST-LIO2's /Odometry pose.
+    save_directory: "saga_lio_results"
+    cloud_topic: "/cloud_registered_body"
+
+    keyframe_meter_gap: 0.5
+    keyframe_deg_gap: 5.0
+    sc_dist_thres: 0.30
+    sc_max_radius: 80.0
+
+    # Reject geometrically implausible matches before adding graph factors.
+    loop_fitness_thres: 0.20
+    # Drift-aware gate: Scan Context only compares keyframes within this odometry distance; it must
+    # exceed the accumulated LIO drift or true revisits are never candidates. ICP fitness still gates.
+    loop_max_odom_distance: 100.0
+    icp_max_correspondence_distance: 5.0
+    # Noise parameters are specified as variances (not standard deviations).
+    loop_noise_score: 0.1
+    odom_rotation_variance: 0.000001
+    odom_translation_variance: 0.0001
+    # Per-axis noise: Z and roll/pitch follow LIO, loops correct x, y, yaw.
+    odom_z_variance: 0.0001
+    odom_roll_pitch_variance: 0.000001
+    loop_z_variance: 1.0
+    loop_roll_pitch_variance: 0.1
+    # Loops re-measured with a two-stage ICP (coarse + point-to-plane).
+    loop_refine: true
+    loop_refine_voxel: 0.2
+    loop_refine_corr_1: 1.0
+    loop_refine_corr_2: 0.3
+    # ICP initialised with the Scan Context yaw; loop gates on updated poses / first loop.
+    loop_yaw_init: true
+    loop_gate_updated: true
+    loop_gate_first: true
+    # Robust loop kernel: "dcs" or "cauchy".
+    loop_kernel: "dcs"
+    loop_cauchy_c: 1.0
+    # Roll/pitch prior from the Xsens AHRS (/imu/data), sigma 3 deg, B = identity
+    # Assumes the AHRS frame coincides with the body frame; set 0 to disable (e.g. MCD VIRAL).
+    attitude_sigma_deg: 3.0
+    # Keyframe step > 3 m (normal 0.5 m) = LIO jump / data gap -> loose odometry edge.
+    odom_gap_step: 3.0
+    # Keyframe step > 50 m = LIO diverged -> freeze the graph (keep last estimate).
+    odom_lost_step: 50.0
+    mapviz_filter_size: 0.20

@@ -1,0 +1,15 @@
+/vn100/imu:
+  history: keep_last
+  depth: 8000
+  reliability: reliable
+  durability: volatile
+/vn200/imu:
+  history: keep_last
+  depth: 8000
+  reliability: reliable
+  durability: volatile
+/livox/lidar:
+  history: keep_last
+  depth: 200
+  reliability: reliable
+  durability: volatile

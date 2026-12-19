@@ -1,0 +1,50 @@
+/**:
+    ros__parameters:
+        feature_extract_enable: false
+        # Point downsampling and voxel map resolution.
+        point_filter_num: 2
+        max_iteration: 3
+        filter_size_surf: 0.3
+        filter_size_map: 0.3
+        cube_side_length: 1000.0
+        runtime_pos_log_enable: false
+        map_file_path: "map.pcd"
+
+        common:
+            lid_topic: "/velodyne_points_corrected"
+            imu_topic: "/imu/data"
+            time_sync_en: false
+            time_offset_lidar_to_imu: 0.0
+
+        preprocess:
+            lidar_type: 2
+            scan_line: 16
+            scan_rate: 10
+            timestamp_unit: 0
+            # Minimum range threshold to exclude the sensor mount.
+            blind: 1.5
+
+        mapping:
+            acc_cov: 0.1
+            gyr_cov: 0.1
+            b_acc_cov: 0.0001
+            b_gyr_cov: 0.0001
+            fov_degree: 360.0
+            det_range: 100.0
+            extrinsic_est_en: false
+            # LiDAR-to-IMU translation (m).
+            extrinsic_T: [-0.0355411, -0.0162130, 0.1043620]
+            # LiDAR-to-IMU rotation (row-major) of the Velodyne VLP-16 / Xsens MTi-G-700 rig.
+            extrinsic_R: [-0.990648531,  0.129402832, -0.043248072,
+                          -0.130221122, -0.991344998,  0.016659991,
+                          -0.040717910,  0.022136008,  0.998925447]
+
+        publish:
+            path_en: true
+            scan_publish_en: true
+            dense_publish_en: true
+            scan_bodyframe_pub_en: true
+
+        pcd_save:
+            pcd_save_en: false
+            interval: -1
